@@ -21,6 +21,7 @@ Multiple reports :- The dashboard is divided into 5 reports (home(report1),Insur
 for exploring the reason of failed transactions and where the transaction are happing maximum.
 KPI Visualization:- Their are four KPI which is Transaction amount,total transaction,Successfultransaction,Failedtransaction which displays important performance indicators through visual elements.
 Data Visualization:-Uses charts, graphs and interactive visuals to simplify complex data.
+
 Business Insights :-
 Which month have the highest Transaction?
 Which month have the maximum number of Failed transaction?
@@ -34,6 +35,8 @@ Is their any failed transaction for loan if it yes then what are the reason of f
 which service have maximum number of transaction?
 Which bill category have maximum and minimum transaction and in which month?
 Which Money transfer service is used to maximum transaction?
+
+
 #Dashboard Preview
 Report-01 [https://github.com/anj234/Phonepay-Dashboard/blob/main/Report-01.png]
 Report-02 [https://github.com/anj234/Phonepay-Dashboard/blob/main/Report-02.png]

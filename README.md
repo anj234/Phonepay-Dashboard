@@ -19,5 +19,22 @@ Features & Highlights:-
 Interactive Dashboard:-Easy to understand visual representation of PhonePay transaction of year 2024
 Multiple reports :- The dashboard is divided into 5 reports (home(report1),Insurance(report2),Loans(report3),Money&Trans(report3),Recharge&Electricity Bills(report5)
 for exploring the reason of failed transactions and where the transaction are happing maximum.
+KPI Visualization:- Their are four KPI which is Transaction amount,total transaction,Successfultransaction,Failedtransaction which displays important performance indicators through visual elements.
+Data Visualization:-Uses charts, graphs and interactive visuals to simplify complex data.
+Business Insights :-
+Which month have the highest Transaction?
+Which month have the maximum number of Failed transaction?
+What are the reason of Failed transaction?
+Which type of Insurance Category have maximum number of transaction?
+In which month transaction for insurance is maximum?
+How many insurance transaction are failed and what are the reason of failed transaction?
+Which month have maximum loan transaction?
+Which loan category have maximum and minimum transaction?
+Is their any failed transaction for loan if it yes then what are the reason of failed transaction?
+which service have maximum number of transaction?
+Which bill category have maximum and minimum transaction and in which month?
+Which Money transfer service is used to maximum transaction?
+
+
 
 

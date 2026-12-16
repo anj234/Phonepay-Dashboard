@@ -37,8 +37,8 @@ Which Money transfer service is used to maximum transaction?
 #Dashboard Preview
 Report-01 [https://github.com/anj234/Phonepay-Dashboard/blob/main/Report-01.png]
 Report-02 [https://github.com/anj234/Phonepay-Dashboard/blob/main/Report-02.png]
-Report-03 [
-Report-04 
+Report-03 [https://github.com/anj234/Phonepay-Dashboard/blob/main/Report-03.png]
+Report-04 [
 Report-05
 
 
